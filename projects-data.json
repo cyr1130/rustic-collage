@@ -274,6 +274,26 @@
       "thumbnailTitle": "Milla Villa Show Room"
     },
     {
+      "id": "01-copy-2",
+      "name": "Daejeon I-PARK ",
+      "thumbnail": "./images/projects/1798435211664-jerrygrapher_17_-_134_.webp",
+      "title": "Daejeon I-PARK ",
+      "description": "Stay Design Studio",
+      "details": "Rustic Collage Premium Oak 3",
+      "size": "14/3 x 190 x 1900",
+      "gallery": [
+        "./images/projects/1798435286956-4a1377b9-0b17-4ade-9e72-8d75d92ace2d.webp",
+        "./images/projects/1798435294311-jerrygrapher_1_-_134_.webp",
+        "./images/projects/1798435301149-jerrygrapher_29_-_134_.webp",
+        "./images/projects/1798435310175-jerrygrapher_25_-_134_.webp",
+        "./images/projects/1798435326930-jerrygrapher_34_-_134_.webp",
+        "./images/projects/1798435384009-jerrygrapher_66_-_134_.webp",
+        "./images/projects/1798435378373-6cec1be8-4796-4c0a-aba8-154fa9668c16.webp"
+      ],
+      "thumbnailDesc": "Rustic Collage Premium Oak 3",
+      "thumbnailTitle": "Daejeon I-PARK "
+    },
+    {
       "id": "01-copy-copy-copy-copy",
       "name": "A Blue-Columned House (푸른기둥의 집)",
       "thumbnail": "./images/projects/1779505946513-KakaoTalk_20251025_123523421.webp",
